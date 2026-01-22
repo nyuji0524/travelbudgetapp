@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+requests
+playwright
+sqlalchemy
+psycopg2-binary
+pandas
+scikit-learn
+line-bot-sdk
+apscheduler
